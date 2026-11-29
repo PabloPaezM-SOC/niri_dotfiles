@@ -96,17 +96,17 @@ mainbox {
     children: [listview];
     spacing: 0px;
     border: 0px;
-    // separator: none;
-    padding: 5% 0%;                      // use horizontal padding only
+    separator: none;
+    //padding: 5% 0%;                      // use horizontal padding only
     expand: true;                        // makes listview fill available height
     orientation: vertical;
     //valign: 1;                         // center vertically
 }
 
 listview {
-    padding: 10px 290px 10px 400px;
-    spacing: 32px;                       // slightly looser spacing between thumbs
-    columns: 6;
+    padding: 130px 20px;
+    spacing: 12px;                       // slightly looser spacing between thumbs
+    columns: 4;
     lines: 3;
     flow: horizontal;
     fixed-height: true;
@@ -116,25 +116,16 @@ listview {
     separator: none;
     expand: true;                        // vertically centers content
     valign: 0.5;
-    halign: 0.5;                         // horizontally centered too
 }
 
 element {
     border: 1px solid;
-    border-color: transparent;
-    border-radius: 16px;                  // subtle rounded corners
     children: [element-icon];
     background-color: rgba(0,0,0, 0.55);
-    padding: 2px;
+    border-radius:10px;
+    padding: 0px;
     margin: 0px;
 }
-
-/*element.selected {
-    border: 2px solid;
-    border-color: #ffffff;
-    border-radius: 16px;
-    background-color: rgba(255,255,255,0.05);  // soft highlight behind selection
-}*/
 
 element normal.normal,
 element alternate.normal,
@@ -144,7 +135,6 @@ element normal.urgent,
 element alternate.urgent {
     background-color: rgba(10, 20, 25, 0.55);
     border-color: transparent;
-    padding: 18px;
 }
 
 element selected.normal,
@@ -153,16 +143,22 @@ element selected.urgent {
     background-color: rgba(244, 166, 184, 0.18);
     border: 2px solid;
     border-color: #f4a6b8;
-    border-radius: 16px;
-    padding: 3px;
 }
 
+/*element.selected {
+    border: 2px solid;
+    border-color: #ffffff;
+    border-radius: 16px;
+    background-color: rgba(255,255,255,0.05);  // soft highlight behind selection
+}*/
+
+
 element-icon {
-  size: 180px 280px;                   // slightly refined proportions
+    size: 460px 259px;                   // slightly refined proportions
+    background-color: transparent;
     horizontal-align: 0.5;
     vertical-align: 0.5;
-    background-color: transparent;
-    border-radius: 12px;
+    border-radius: 10px;
     expand: true;
     scale: "both";
 }

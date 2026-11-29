@@ -62,12 +62,12 @@ generate_thumbnail() {
     # Agregamos -pix_fmt yuv420p (vital para videos 10-bit) y guardamos el error en un archivo
     ffmpeg -y -ss 00:00:01 -i "$img" -vframes 1 -pix_fmt yuv420p "$cache_file" >/tmp/ffmpeg_rofi.log 2>&1
   elif [[ "$ext" == "gif" ]]; then
-    magick "$img[0]" -define jpeg:size=660x1080 -filter Triangle -strip \
-      -thumbnail 330x540^ -gravity center -extent 330x540 \
+    magick "$img[0]" -define jpeg:size=890x500 -filter Triangle -strip \
+      -thumbnail 445x250^ -gravity center -extent 445x250 \
       -quality 80 +repage "$cache_file" 2>/dev/null
   else
-    magick "$img" -define jpeg:size=660x1080 -filter Triangle -strip \
-      -thumbnail 330x540^ -gravity center -extent 330x540 \
+    magick "$img" -define jpeg:size=890x500 -filter Triangle -strip \
+      -thumbnail 445x250^ -gravity center -extent 445x250 \
       -quality 80 +repage "$cache_file" 2>/dev/null
   fi
 
