@@ -25,8 +25,27 @@
    },
    "favorites": [],
    "providers": {
+      "ai": {
+         "enabled": false
+      },
+      "ai-commands": {
+         "enabled": false
+      },
+      "browser-extension": {
+         "enabled": false
+      },
+      "calculator": {
+         "enabled": false
+      },
       "clipboard": {
+         "enabled": false,
          "entrypoints": {
+            "clear": {
+               "enabled": false
+            },
+            "clear-history": {
+               "enabled": false
+            },
             "history": {
                "enabled": false
             }
@@ -44,6 +63,52 @@
                "enabled": false
             }
          }
+      },
+      "developer": {
+         "enabled": false
+      },
+      "dictation": {
+         "enabled": false
+      },
+      "files": {
+         "enabled": false
+      },
+      "font": {
+         "enabled": false
+      },
+      "media": {
+         "enabled": false
+      },
+      "notes": {
+         "enabled": false
+      },
+      "power": {
+         "enabled": false
+      },
+      "raycast-compat": {
+         "enabled": false
+      },
+      "scripts": {
+         "enabled": false
+      },
+      "snippets": {
+         "enabled": false,
+         "preferences": {
+            "enabled": true,
+            "undo": true,
+            "layout": "",
+            "prePasteDelay": "0",
+            "keyDelay": "2"
+         }
+      },
+      "system": {
+         "enabled": false
+      },
+      "theme": {
+         "enabled": false
+      },
+      "wm": {
+         "enabled": false
       }
    }
 }
