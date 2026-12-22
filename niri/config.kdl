@@ -218,8 +218,8 @@ layout {
 
     border {
       width 1
-      active-color "#BDB8B7"
-      inactive-color "#BDB8B7"
+      active-color "#C1C1C1"
+      inactive-color "#C1C1C1"
     }
 
 
@@ -231,7 +231,7 @@ layout {
 
     focus-ring {
         width 1
-        active-color "#BDB8B7"
+        active-color "#C1C1C1"
 
 
     }
@@ -248,7 +248,7 @@ layout {
 
     /* insert-hint {
         off
-        color "#28402E"
+        color "#000000"
     }
 
     struts {}
